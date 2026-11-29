@@ -15,11 +15,11 @@
             "id": 1209966933,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:29:55Z",
-            "open_issues": 1096,
+            "last_commit": "2026-11-29T03:05:33Z",
+            "open_issues": 1119,
             "owner": "morluto",
             "repo": "rea",
-            "stars": 481531,
+            "stars": 482629,
             "topics": [
               "agent-skills",
               "ai",
@@ -61,7 +61,7 @@
             "open_issues": 501,
             "owner": "osquery",
             "repo": "osquery",
-            "stars": 23809,
+            "stars": 23810,
             "topics": [
               "hacktoberfest",
               "intrusion-detection",
@@ -334,7 +334,7 @@
             "open_issues": 5,
             "owner": "ParetoSecurity",
             "repo": "pareto-mac",
-            "stars": 469,
+            "stars": 468,
             "topics": [
               "endpoint-security",
               "macos",
@@ -424,7 +424,7 @@
             "open_issues": 11,
             "owner": "sorkila",
             "repo": "lockpaw",
-            "stars": 189,
+            "stars": 190,
             "topics": [
               "ai-agents",
               "amphetamine-alternative",
@@ -504,7 +504,7 @@
             "id": 1222452390,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:56:11Z",
+            "last_commit": "2026-11-28T13:08:13Z",
             "open_issues": 2,
             "owner": "thousandflowers",
             "repo": "Raccoon",
@@ -725,6 +725,39 @@
         },
         {
           "node_type": "item",
+          "title": "Hostwatch",
+          "description": "Behavior-based intrusion detection. Learns what's normal on the Mac, links process, file and network events into a story, and can block unknown connections. Source-available (PolyForm Shield).",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Behavior-based intrusion detection for macOS",
+            "homepage": "https://hostwatch.tech",
+            "id": 1441505819,
+            "language": "Swift",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-29T04:14:51Z",
+            "open_issues": 0,
+            "owner": "everythings-gonna-be-alright",
+            "repo": "Hostwatch",
+            "stars": 3,
+            "topics": [
+              "ai",
+              "ai-agent-security",
+              "ai-agents",
+              "endpoint-security",
+              "firewall",
+              "hids",
+              "macos",
+              "macos-security",
+              "mcp",
+              "security",
+              "swift"
+            ]
+          },
+          "first_seen": "2026-11-29T09:38:56.379Z"
+        },
+        {
+          "node_type": "item",
           "title": "SecretBar",
           "description": "Command line tool and menu bar app that stores secrets in the Secure Enclave, reads them with Touch ID and injects them into one process environment.",
           "children": [],
@@ -927,7 +960,7 @@
                 "open_issues": 58,
                 "owner": "sensepost",
                 "repo": "objection",
-                "stars": 9543,
+                "stars": 9542,
                 "topics": [
                   "android",
                   "framework",
@@ -957,7 +990,7 @@
                 "open_issues": 849,
                 "owner": "libimobiledevice",
                 "repo": "libimobiledevice",
-                "stars": 8392,
+                "stars": 8397,
                 "topics": [
                   "c",
                   "ios",
@@ -984,7 +1017,7 @@
                 "open_issues": 31,
                 "owner": "cossacklabs",
                 "repo": "themis",
-                "stars": 1984,
+                "stars": 1985,
                 "topics": [
                   "asymmetric-cryptography",
                   "authentication",
@@ -1058,6 +1091,39 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T13:33:29.287Z"
+            },
+            {
+              "node_type": "item",
+              "title": "IPA-Decrypt",
+              "description": "Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS. Downloads the store package and decrypts it against the matching license, and can recover a FairPlay model on a supported Apple Silicon Mac without a jailbroken device",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery.",
+                "homepage": null,
+                "id": 1465104745,
+                "language": "Go",
+                "license": "GPL-3.0",
+                "last_commit": "2026-11-29T07:23:51Z",
+                "open_issues": 3,
+                "owner": "Re13orn",
+                "repo": "IPA-Decrypt",
+                "stars": 240,
+                "topics": [
+                  "app-store",
+                  "fairplay",
+                  "ios",
+                  "ipa",
+                  "ipa-decrypt",
+                  "ipa-downloader",
+                  "macos",
+                  "reverse-engineering",
+                  "security-research",
+                  "swift",
+                  "testflight"
+                ]
+              },
+              "first_seen": "2026-11-29T09:38:56.379Z"
             },
             {
               "node_type": "item",
@@ -1164,7 +1230,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:36:59.925Z",
+    "last_updated": "2026-11-29T09:38:56.379Z",
     "original_repository_info": {
       "archived": false,
       "description": "OSX and iOS related security tools",
@@ -1172,11 +1238,11 @@
       "id": 29182759,
       "language": "Shell",
       "license": "CC0-1.0",
-      "last_commit": "2026-11-24T22:57:36Z",
-      "open_issues": 3,
+      "last_commit": "2026-11-29T07:00:14Z",
+      "open_issues": 1,
       "owner": "ashishb",
       "repo": "osx-and-ios-security-awesome",
-      "stars": 1782,
+      "stars": 1784,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1187,7 +1253,7 @@
         "security"
       ]
     },
-    "original_repository_sha": "2e5393cbc52924e52d158664030e19a0b88ac2a4",
+    "original_repository_sha": "31853efed8a19a70f56f888fa0f3f88d72b9af53",
     "enhanced_repository": "enhansome/osx-and-ios-security-enhansome",
     "enhanced_repository_description": null,
     "title": "Awesome macOS and iOS Security Related Tools with stars"
