@@ -15,11 +15,11 @@
             "id": 1209966933,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T10:40:32Z",
-            "open_issues": 1098,
+            "last_commit": "2026-12-01T18:17:54Z",
+            "open_issues": 1115,
             "owner": "morluto",
             "repo": "rea",
-            "stars": 484037,
+            "stars": 485853,
             "topics": [
               "agent-skills",
               "ai",
@@ -61,7 +61,7 @@
             "open_issues": 504,
             "owner": "osquery",
             "repo": "osquery",
-            "stars": 23814,
+            "stars": 23818,
             "topics": [
               "hacktoberfest",
               "intrusion-detection",
@@ -301,7 +301,7 @@
             "id": 694104435,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T00:13:50Z",
+            "last_commit": "2026-12-01T15:58:33Z",
             "open_issues": 6,
             "owner": "Lennolium",
             "repo": "swiftGuard",
@@ -330,8 +330,8 @@
             "id": 385891121,
             "language": "Swift",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T09:08:21Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-01T09:03:34Z",
+            "open_issues": 4,
             "owner": "ParetoSecurity",
             "repo": "pareto-mac",
             "stars": 469,
@@ -462,11 +462,11 @@
             "id": 1241521746,
             "language": "Swift",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T12:03:42Z",
+            "last_commit": "2026-11-30T14:51:37Z",
             "open_issues": 1,
             "owner": "AlexTkDev",
             "repo": "MacOSCleaner",
-            "stars": 163,
+            "stars": 165,
             "topics": [
               "app-uninstaller",
               "apple-silicon",
@@ -504,7 +504,7 @@
             "id": 1222452390,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:28:21Z",
+            "last_commit": "2026-11-30T15:36:01Z",
             "open_issues": 2,
             "owner": "thousandflowers",
             "repo": "Raccoon",
@@ -694,11 +694,11 @@
             "id": 1441505819,
             "language": "Swift",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T06:12:10Z",
+            "last_commit": "2026-12-01T06:36:31Z",
             "open_issues": 0,
             "owner": "everythings-gonna-be-alright",
             "repo": "Hostwatch",
-            "stars": 22,
+            "stars": 24,
             "topics": [
               "ai",
               "ai-agent-security",
@@ -878,8 +878,8 @@
                 "id": 1360628525,
                 "language": "Dart",
                 "license": "MIT",
-                "last_commit": "2026-11-10T15:16:13Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T14:58:33Z",
+                "open_issues": 1,
                 "owner": "cpeoples",
                 "repo": "dvma",
                 "stars": 11,
@@ -990,7 +990,7 @@
                 "open_issues": 849,
                 "owner": "libimobiledevice",
                 "repo": "libimobiledevice",
-                "stars": 8400,
+                "stars": 8404,
                 "topics": [
                   "c",
                   "ios",
@@ -1059,7 +1059,7 @@
                 "open_issues": 25,
                 "owner": "ReversecLabs",
                 "repo": "needle",
-                "stars": 1401,
+                "stars": 1402,
                 "topics": [
                   "ios",
                   "mobile",
@@ -1070,6 +1070,39 @@
                 ]
               },
               "first_seen": "2026-08-28T13:33:29.287Z"
+            },
+            {
+              "node_type": "item",
+              "title": "IPA-Decrypt",
+              "description": "Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS. Downloads the store package and decrypts it against the matching license, and can recover a FairPlay model on a supported Apple Silicon Mac without a jailbroken device",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery.",
+                "homepage": null,
+                "id": 1465104745,
+                "language": "Go",
+                "license": "GPL-3.0",
+                "last_commit": "2026-12-01T08:49:07Z",
+                "open_issues": 2,
+                "owner": "Re13orn",
+                "repo": "IPA-Decrypt",
+                "stars": 430,
+                "topics": [
+                  "app-store",
+                  "fairplay",
+                  "ios",
+                  "ipa",
+                  "ipa-decrypt",
+                  "ipa-downloader",
+                  "macos",
+                  "reverse-engineering",
+                  "security-research",
+                  "swift",
+                  "testflight"
+                ]
+              },
+              "first_seen": "2026-11-29T09:38:56.379Z"
             },
             {
               "node_type": "item",
@@ -1091,39 +1124,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T13:33:29.287Z"
-            },
-            {
-              "node_type": "item",
-              "title": "IPA-Decrypt",
-              "description": "Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS. Downloads the store package and decrypts it against the matching license, and can recover a FairPlay model on a supported Apple Silicon Mac without a jailbroken device",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery.",
-                "homepage": null,
-                "id": 1465104745,
-                "language": "Go",
-                "license": "GPL-3.0",
-                "last_commit": "2026-11-29T12:08:07Z",
-                "open_issues": 3,
-                "owner": "Re13orn",
-                "repo": "IPA-Decrypt",
-                "stars": 308,
-                "topics": [
-                  "app-store",
-                  "fairplay",
-                  "ios",
-                  "ipa",
-                  "ipa-decrypt",
-                  "ipa-downloader",
-                  "macos",
-                  "reverse-engineering",
-                  "security-research",
-                  "swift",
-                  "testflight"
-                ]
-              },
-              "first_seen": "2026-11-29T09:38:56.379Z"
             },
             {
               "node_type": "item",
@@ -1158,7 +1158,7 @@
                 "id": 1389448582,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T13:49:02Z",
+                "last_commit": "2026-12-01T03:02:18Z",
                 "open_issues": 8,
                 "owner": "Ostorlab",
                 "repo": "rasp",
@@ -1230,7 +1230,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T10:47:57.373Z",
+    "last_updated": "2026-12-01T18:19:15.267Z",
     "original_repository_info": {
       "archived": false,
       "description": "OSX and iOS related security tools",
@@ -1242,7 +1242,7 @@
       "open_issues": 2,
       "owner": "ashishb",
       "repo": "osx-and-ios-security-awesome",
-      "stars": 1784,
+      "stars": 1783,
       "topics": [
         "awesome",
         "awesome-list",
